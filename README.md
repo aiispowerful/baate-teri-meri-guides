@@ -6,5 +6,6 @@ Free AI tool guides from [@baate.teri.meri](https://www.instagram.com/baate.teri
 |---|---|
 | FRAMES | [HyperFrames (HeyGen) free AI video editor](frames/README.md) |
 | GTA | [GTA-style poster from your selfie (Gemini)](gta6/README.md) |
+| AVATAR6 | [HeyGen Avatar 6 — gestures, free plan, setup](avatar6/README.md) |
 
 Not affiliated with any of the tools mentioned. Features and limits change, so always check the official pages.
