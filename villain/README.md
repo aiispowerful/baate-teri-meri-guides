@@ -54,7 +54,7 @@ Opening entrance shot:
 True extreme low angle: the camera is on the dusty floor, very close, looking steeply up at [CHARACTER LOCK]. His face is clearly visible, lit by a hard cold blue-green key from the side and below, with a bright warm backlight blazing from the dusty village doorway behind him and floating dust in the beams. He towers over the lens with a slow menacing smirk. Slow push-in toward his chin and face. Photoreal, cinematic, no text.
 ```
 
-Cameo (Part 2 teaser):
+Cameo (Part 3 teaser):
 
 ```
 The villain lies groaning beside a tipped armchair, a steel bowl of malai on the floor. Warm golden light pours through the doorway. Doodhwala Man (maroon gamcha cape, maroon eye mask, white vest and dhoti, steel milk-can belt) steps in, picks up the bowl and holds it up proudly. Slow push-in. Photoreal, comedic.
