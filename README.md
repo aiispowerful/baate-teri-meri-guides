@@ -8,5 +8,6 @@ Free AI tool guides from [@baate.teri.meri](https://www.instagram.com/baate.teri
 | GTA | [GTA-style poster from your selfie (Gemini)](gta6/README.md) |
 | AVATAR6 | [HeyGen Avatar 6 — gestures, free plan, setup](avatar6/README.md) |
 | DESI | [Gaon ka Superhero AI video — Google Flow prompts, free credits](desi/README.md) |
+| VILLAIN | [Malai Chor villain-trend AI video — Gemini + Google Flow prompts, free credits](villain/README.md) |
 
 Not affiliated with any of the tools mentioned. Features and limits change, so always check the official pages.
