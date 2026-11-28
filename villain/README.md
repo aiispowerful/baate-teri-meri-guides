@@ -19,10 +19,12 @@ Limits change, so check the official pages before you start.
 ## 2. Character lock (paste in EVERY prompt)
 
 ```
-Malai Chor: an original comedic Indian village villain, lean man in his 40s, dark curly hair, thick curled black moustache smeared with white malai (cream), dark teal-green checked gamcha tied as an eye mask, dark charcoal kurta, black shawl, a steel bowl of malai. Worn brown leather armchair.
+Malai Chor: an original filmy desi dacoit-style villain, heavy man in his 40s-50s, scar down the right cheek, dark red tilak on the forehead, narrowed kohl-rimmed eyes under heavy brows, rough stubble, one gold tooth, a sly one-sided smirk, thick black twirled handlebar moustache with one smooth glossy white malai (cream) streak smeared along its right half to the tip, dark teal-green checked gamcha tied as a headwrap (eyes uncovered), black kurta with a dark coarse blanket shawl over the shoulders, a leather belt across the chest holding a row of steel spoons like ammunition, chunky silver rings, a steel bowl of smooth white malai. Hunched, predatory posture. Low camera angle, slightly off-centre. Hard cold teal under-light and side light, half the face in deep black shadow, desaturated, near-black background. Never friendly. Photoreal, five fingers on each hand, no text.
 ```
 
-(Doodhwala Man lock is in the [DESI guide](../desi/README.md).)
+Tip: the malai must look like **smooth cream**, not rice. Add "smooth glossy cream, no grains" if the AI draws rice.
+
+(Doodhwala Man's lock is in the [DESI guide](../desi/README.md): warm golden light, upright, eye level. That contrast, warm hero vs cold crooked villain, is what makes the villain read as a villain.)
 
 ---
 
@@ -31,13 +33,13 @@ Malai Chor: an original comedic Indian village villain, lean man in his 40s, dar
 Upload a selfie of **yourself or a friend who agreed**. Then write:
 
 ```
-Turn this person into a desi villain portrait: dark teal-green checked gamcha eye mask, moustache smeared with white malai, dark charcoal kurta and black shawl, sitting in a worn brown leather armchair. Hard cold blue-green side light, dark background, low angle. Keep the face recognisable. Photoreal, no text.
+Turn this person into a desi villain portrait: dark teal-green checked gamcha headwrap, a smooth white malai streak along a thick twirled black moustache, sly one-sided smirk with narrowed kohl-rimmed eyes, scar on the cheek, black kurta with a dark coarse blanket shawl, a belt of steel spoons across the chest, a steel bowl of malai, sitting hunched in a worn brown leather armchair. Hard cold teal under-light and side light, half the face in shadow, near-black background, low angle. Keep the face recognisable. Photoreal, no text.
 ```
 
 Also make a **back view** of the same chair for the opening shot:
 
 ```
-Same man and chair, seen from behind in the armchair, locked camera, hard cold blue-green side light, dark background, dust in the beam. Photoreal.
+Same man and armchair, seen from behind, dark teal check gamcha headwrap with the knotted tail hanging down, dark coarse shawl over the shoulders, locked camera slightly low, cold teal side light, near-black room, dust in the beam. Photoreal.
 ```
 
 ## 4. Step 2: Google Flow (photo → video)
@@ -45,28 +47,28 @@ Same man and chair, seen from behind in the armchair, locked camera, hard cold b
 Add the back-view image as the first frame:
 
 ```
-Locked-off camera, no camera movement. The leather armchair slowly begins a villain swivel, turns to face the camera revealing the man with a smug evil grin. He leans back too far with a proud laugh and the armchair tips over backwards, crashing to the floor, malai bowl flying, dust puff. In the last second he lies stunned. Hard cold blue-green side light, dark background. Photoreal, comedic timing.
+Locked-off camera, no camera movement. The leather armchair seen from behind slowly swivels around to face the camera, revealing the hunched villain [CHARACTER LOCK] holding one steel bowl of malai in his lap with a sly smirk. He throws his head back in an evil laugh, leans back too far and the armchair tips over backwards, crashing to the floor with a dust puff, the single bowl flying up and spilling malai. In the last second he lies stunned. Hard cold teal light, near-black room. Photoreal, comedic timing, exactly one bowl, no morphing.
 ```
 
 Opening entrance shot:
 
 ```
-True extreme low angle: the camera is on the dusty floor, very close, looking steeply up at [CHARACTER LOCK]. His face is clearly visible, lit by a hard cold blue-green key from the side and below, with a bright warm backlight blazing from the dusty village doorway behind him and floating dust in the beams. He towers over the lens with a slow menacing smirk. Slow push-in toward his chin and face. Photoreal, cinematic, no text.
+True extreme low angle: the camera is on the dusty floor, very close, looking steeply up at [CHARACTER LOCK]. He towers over the lens, hunched, head slightly off-centre, with a slow sly smirk and narrowed eyes. Hard cold teal under-light and side light, half his face in deep shadow, a faint warm light behind him from the doorway, floating dust. Slow push-in toward his chin and face. Photoreal, cinematic, no text.
 ```
 
 Cameo (Part 3 teaser):
 
 ```
-The villain lies groaning beside a tipped armchair, a steel bowl of malai on the floor. Warm golden light pours through the doorway. Doodhwala Man (maroon gamcha cape, maroon eye mask, white vest and dhoti, steel milk-can belt) steps in, picks up the bowl and holds it up proudly. Slow push-in. Photoreal, comedic.
+The villain [CHARACTER LOCK] lies groaning on the floor beside a tipped armchair, one steel bowl of malai spilled beside him. Warm golden light pours through the doorway. Doodhwala Man (maroon gamcha worn as a cape, maroon eye mask, white vest and dhoti, steel milk-can belt) walks in, steps over him and stands proudly with hands on hips. Slow push-in. Photoreal, comedic, five fingers on each hand.
 ```
 
 ## 5. The lighting secret (hero vs villain)
 
 | | Hero | Villain |
 |---|---|---|
-| Light | warm, from the front | cold blue-green, hard, from the side |
-| Camera | eye level / golden hour | low angle |
-| Background | bright village | dark, deep shadows |
+| Light | warm, golden, from the front | cold teal, hard, from the side and below |
+| Camera | eye level / golden hour, upright | low angle, hunched, off-centre |
+| Background | bright village | near-black, deep shadows |
 
 ## 6. Edit
 
