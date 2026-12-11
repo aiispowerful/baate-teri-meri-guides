@@ -21,31 +21,38 @@ Apni gali ki ek photo, ek prompt, aur woh same frame anime Japan ban jaata hai. 
 
 ## 3. MASTER PROMPT (copy-paste)
 
+Yeh prompt photo ko **2D anime painting** bana deta hai, sirf thoda sa filter nahi. Layout aur camera angle wahi rehte hain, isliye whip transition match hota hai.
+
 ```
-Redraw this exact photo as a Japanese anime street scene, in hand-painted Japanese anime film background art style: soft painted sky, clean line art, warm cel shading.
-Keep the composition, camera angle, perspective, vanishing point, and the position and size of every building, road, vehicle, tree and object EXACTLY the same as my photo.
-Only change the art style, and swap Indian details for Japanese ones: roofs become dark Japanese tile roofs, shop boards become red paper lanterns and noren curtains, walls become wooden facades with sliding shoji windows, add one small drink vending machine by a doorway.
-Same time of day and same lighting. No text, no letters, do not add new people.
+Convert this photograph into a 2D hand-drawn Japanese anime background painting, in the style of a Studio Ghibli / Makoto Shinkai anime film background: cel-shaded, flat colour fills, bold clean ink line art, hand-painted sky with big soft clouds, soft bloom, vivid saturated colours. It must look like a frame from an anime film, definitely NOT photorealistic, with no photo textures at all.
+Keep the exact layout, camera angle, perspective, and the position and size of every building, road, vehicle, tree and object exactly the same as my photo.
+Swap Indian details for Japanese ones: dark tile roofs, wooden facades with sliding shoji windows, red paper lanterns and noren curtains, one small drink vending machine.
+Bright blue sky. No text, no letters, no kanji, do not add new people.
 ```
 
-Agar layout badal jaaye, usi chat mein likho: *"The layout changed. Redo it and keep every building, the road and the camera angle exactly like my photo. Only change the style."*
+Agar prompt mein studio ka naam refuse ho jaaye, "Studio Ghibli / Makoto Shinkai" hata ke bas "Japanese anime film background art" likho.
+
+Agar abhi bhi photo jaisa lage, usi chat mein likho: *"This still looks like a photo. Redo it as a flat-colour, cel-shaded 2D anime painting with clean ink outlines, and keep the layout exactly the same."*
+Agar layout badal jaaye: *"The layout changed. Redo it and keep every building, the road and the camera angle exactly like my photo. Only change the style."*
+
+**Tip:** photo normal din ki, overcast ya daylight mein lo (golden hour ya heavy filter wali photo mat lo). Seedhi, sadharan phone photo pe anime effect sabse zyada dikhta hai.
 
 ## 4. Location add-ons (master prompt ke end mein jodo)
 
 ```
-CHAI TAPRI: the tea stall becomes a tiny Japanese tea and ramen stand with a noren curtain and one red paper lantern, the signboard becomes a blank wooden plaque, the tree gets a few pink cherry blossoms.
+CHAI TAPRI: the tea stall becomes a tiny Japanese tea and ramen stand with a noren curtain and one red paper lantern, the signboard stays blank, the tree becomes a pink cherry blossom tree with drifting petals.
 ```
 ```
-MANDIR WALI GALI: the temple becomes a Japanese wooden shrine with a curved roof and a red torii gate in front, in the same position and size; flower piles become orange autumn maple leaves with small stone lanterns.
+MANDIR WALI GALI: the temple becomes a Japanese wooden shrine with a curved roof and a red torii gate in front, in the same position and size; flower piles become red-orange maple leaves with small stone lanterns; the flag becomes a plain red banner with no writing.
 ```
 ```
-RAILWAY PHATAK: it becomes a classic Japanese railway crossing with a yellow-and-black striped barrier arm and a post with two round red crossing lights; the cabin becomes a small Japanese station hut.
+RAILWAY PHATAK: it becomes a classic Japanese railway crossing with a yellow-and-black striped barrier arm and a signal post with a cross sign and two round red lights; the cabin becomes a small Japanese station hut; deep blue sky with big clouds.
 ```
 ```
-BAARISH WALA BAZAAR: keep the rain and wet reflections; tarpaulins become striped Japanese shop awnings, the auto-rickshaw becomes a small Japanese delivery van in the same spot, the street becomes a Japanese shopping street.
+BAARISH WALA BAZAAR: keep the rain, painted rain streaks and wet reflections; tarpaulins become striped Japanese shop awnings, shop signs become paper lanterns with no writing; if there is a vehicle, it becomes a small Japanese delivery van in the same spot.
 ```
 ```
-MERA GAON: houses become Japanese thatched and tiled farmhouses, the big tree becomes a giant pink cherry blossom tree in the same position and size, add a small red torii gate far down the lane and a few drifting petals.
+MERA GAON: houses become Japanese thatched and tiled farmhouses, the big tree becomes a giant pink cherry blossom tree in the same position and size, add a small red torii gate far down the lane and a few drifting petals; deep blue sky with huge clouds.
 ```
 
 ## 5. Motion (Google Flow, optional)
@@ -70,6 +77,6 @@ No credits left, or it's peak hours? Skip Flow: put both photos in CapCut, give 
 ## ⚠️ Safety and copyright
 
 - Apni khud ki li hui photo use karo. Agar photo mein log hain, unke chehre clear na hon ya unki permission ho.
-- Kisi famous studio ya artist ka naam prompt mein mat daalo; generic "anime film background" style kaafi hai.
+- Studio ka naam style ke hint ke liye hai; kisi asli film ke characters ya scenes copy mat karo, apni khud ki photo se original scene banao.
 - Post ko AI-generated label karo (Instagram "AI info" label).
 - Not affiliated with Google. Features, prices and limits change, so always check the official pages.
