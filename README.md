@@ -10,5 +10,6 @@ Free AI tool guides from [@baate.teri.meri](https://www.instagram.com/baate.teri
 | DESI | [Gaon ka Superhero AI video — Google Flow prompts, free credits](desi/README.md) |
 | VILLAIN | [Malai Chor villain-trend AI video — Gemini + Google Flow prompts, free credits](villain/README.md) |
 | FLOW | [Google Flow free India — make a short AI film in 3 steps (credits, prompts, edit)](flow/README.md) |
+| PROMPT | [Christmas AI photo from your selfie — Gemini master prompt + 4 style variants (free)](christmas/README.md) |
 
 Not affiliated with any of the tools mentioned. Features and limits change, so always check the official pages.
